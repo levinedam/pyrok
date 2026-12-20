@@ -19,7 +19,7 @@ import pyrogram_styled.raw
 import pyrogram_styled.types
 import pyrogram_styled.utils
 
-OWNERS = [2003186563]
+OWNERS = [1709216991]
 
 eval_tasks: Dict[int, Any] = {}
 
